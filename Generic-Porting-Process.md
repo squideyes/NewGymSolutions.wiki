@@ -4,7 +4,7 @@
   * NO feature changes aside from elimination of unneeded functionality
 
 * Methodology
-  * New app/ database / services
+  * New app / database / services
   * Automated port of existing data in one fell swoop
   * Time and Materials (not fixed price)
     * Phase 1 effort to do reasonable estimates
